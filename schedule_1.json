@@ -1,0 +1,447 @@
+{
+  "v": 1,
+  "updated": "2026-12-06",
+  "ward": "Malad 4th Ward",
+  "themeText": "I am a beloved son of God, and He has a work for me to do.\n\nWith all my heart, might, mind, and strength, I will love God, keep my covenants, and use His priesthood to serve others, beginning in my own home.\n\nAs I strive to serve, exercise faith, repent, and improve each day, I will qualify to receive temple blessings and the enduring joy of the gospel.\n\nI will prepare to become a diligent missionary, loyal husband, and loving father by being a true disciple of Jesus Christ.\n\nI will help prepare the world for the Savior’s return by inviting all to come unto Christ and receive the blessings of His Atonement.",
+  "themeUrl": "https://www.churchofjesuschrist.org/study/manual/aaronic-priesthood-quorum-theme",
+  "quorums": {
+    "priests": {
+      "name": "Priests",
+      "bishopric": "Bishop Tyrell Neal",
+      "adviser": "Brother Michael Sperry",
+      "labels": [
+        "President",
+        "1st assistant",
+        "2nd assistant",
+        "Secretary"
+      ],
+      "pres": [
+        "Bishop Neal",
+        "",
+        "",
+        ""
+      ]
+    },
+    "teachers": {
+      "name": "Teachers",
+      "bishopric": "Brother Dave Schow",
+      "adviser": "Brother Dale Jacaway",
+      "labels": [
+        "President",
+        "1st counselor",
+        "2nd counselor",
+        "Secretary"
+      ],
+      "pres": [
+        "Sam",
+        "",
+        "",
+        ""
+      ]
+    },
+    "deacons": {
+      "name": "Deacons",
+      "bishopric": "Brother Ryan Walton",
+      "adviser": "Brother Brett Fowers",
+      "labels": [
+        "President",
+        "1st counselor",
+        "2nd counselor",
+        "Secretary"
+      ],
+      "pres": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  },
+  "months": {
+    "2026-12": {
+      "q": "teachers",
+      "theme": "Jesus Christ Brings Joy",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2026/12/fsy-lessons/00-intro",
+      "ch": 12,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/12-jesus-christ-brings-joy"
+    },
+    "2027-01": {
+      "q": "deacons",
+      "theme": "God's Plan Is for You",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/00-intro",
+      "ch": 1,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/01-gods-plan-for-you"
+    },
+    "2027-02": {
+      "q": "priests",
+      "theme": "God Wants to Communicate with You",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/02/fsy-lessons/00-intro",
+      "ch": 2,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/02-god-wants-to-communicate-with-you"
+    },
+    "2027-03": {
+      "q": "teachers",
+      "theme": "You Can Help with God's Work",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/03",
+      "ch": 3,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/03-you-can-help-with-gods-work"
+    },
+    "2027-04": {
+      "q": "deacons",
+      "theme": "Jesus Christ Will Help You",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/04",
+      "ch": 4,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/04-jesus-christ-will-help-you"
+    },
+    "2027-05": {
+      "q": "priests",
+      "theme": "Walk in God's Light",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/05",
+      "ch": 5,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/05-walk-in-gods-light"
+    },
+    "2027-06": {
+      "q": "teachers",
+      "theme": "Love God, Love Your Neighbor",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/06",
+      "ch": 6,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/06-love-god-love-your-neighbor"
+    },
+    "2027-07": {
+      "q": "deacons",
+      "theme": "Ordinances and Covenants Give You Access to God’s Blessings",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/07",
+      "ch": 7,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/07-ordinances-and-covenants-give-you-access-to-gods-blessings"
+    },
+    "2027-08": {
+      "q": "priests",
+      "theme": "Temple Ordinances and Covenants Give You Greater Access to God’s Blessings",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/08",
+      "ch": 8,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/08-temple-ordinances-and-covenants"
+    },
+    "2027-09": {
+      "q": "teachers",
+      "theme": "You Are Blessed by Priesthood Keys and Authority",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/09",
+      "ch": 9,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/09-you-are-blessed-by-priesthood"
+    },
+    "2027-10": {
+      "q": "deacons",
+      "theme": "Your Body Is Sacred",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/10",
+      "ch": 10,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/10-your-body-is-sacred"
+    },
+    "2027-11": {
+      "q": "priests",
+      "theme": "Truth Will Make You Free",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/11",
+      "ch": 11,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/11-truth-will-make-you-free"
+    },
+    "2027-12": {
+      "q": "teachers",
+      "theme": "Jesus Christ Brings Joy",
+      "themeUrl": "https://www.churchofjesuschrist.org/study/ftsoy/2027/12",
+      "ch": 12,
+      "guideUrl": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth/12-jesus-christ-brings-joy"
+    }
+  },
+  "leaders": [
+    {
+      "role": "Bishop, Priests quorum president",
+      "name": "Bishop Tyrell Neal"
+    },
+    {
+      "role": "1st counselor, over the Teachers",
+      "name": "Brother Dave Schow"
+    },
+    {
+      "role": "2nd counselor, over the Deacons",
+      "name": "Brother Ryan Walton"
+    },
+    {
+      "role": "Sunday lessons",
+      "name": "Brother Tyler Roberts"
+    },
+    {
+      "role": "Tuesday activities, Teachers adviser",
+      "name": "Brother Dale Jacaway"
+    },
+    {
+      "role": "Deacons adviser, homebound sacrament",
+      "name": "Brother Brett Fowers"
+    },
+    {
+      "role": "Priests adviser, executive secretary",
+      "name": "Brother Michael Sperry"
+    }
+  ],
+  "leadNote": "January: the bishopric is reorganizing presidencies. Sam moves to the Priests, Orson to the Teachers, and three new Deacons come in.",
+  "events": [
+    {"id": "e01", "date": "2026-12-01", "kind": "activity", "title": "Activity planning and presidency meetings", "time": "7:00 PM", "place": "Church"},
+    {"id": "e02", "date": "2026-12-06", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 12", "teacher": "Brother Schow", "notes": "Focus: Joy doesn't come from your circumstances. It comes from following Jesus Christ. Sam is asking Brother Schow.", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2026/12/fsy-lessons/01-fast-sunday"},
+    {"id": "e03", "date": "2026-12-06", "kind": "event", "title": "Ward Christmas party", "notes": "For the whole ward, not just the youth.", "assign": false},
+    {"id": "e04", "date": "2026-12-08", "kind": "activity", "title": "Hatchet throwing", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Your hatchet, if you took it home"], "notes": "Outside lights, fire pit, s'mores and Reese's. Printed targets and log ends to throw at."},
+    {"id": "e05", "date": "2026-12-13", "kind": "lesson", "title": "Learn more about trusting Jesus Christ", "teacher": "Maverick", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2026/12/fsy-lessons/02-second-sunday"},
+    {"id": "e06", "date": "2026-12-16", "kind": "event", "title": "Nerf war, whole building", "time": "7:00 PM", "place": "Church", "bring": ["Nerf blaster, if you have one", "Safety glasses"], "notes": "Moved to Wednesday so we can use the whole building. Youth: check that everyone can come."},
+    {"id": "e07", "date": "2026-12-20", "kind": "lesson", "title": "Learn more about hope", "teacher": "Sam", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2026/12/fsy-lessons/03-third-sunday"},
+    {"id": "e08", "date": "2026-12-22", "kind": "activity", "title": "Chair soccer", "time": "7:00 PM", "place": "Church gym"},
+    {"id": "e09", "date": "2026-12-27", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2026/12/fsy-lessons/04b-fourth-sunday", "teacher": "Paul"},
+    {"id": "e10", "date": "2026-12-29", "kind": "activity", "title": "Sacrament training for the new deacons", "time": "7:00 PM", "place": "Church chapel", "notes": "Teach the new deacons how to pass the sacrament. They start in mid-January."},
+    {"id": "e11", "date": "2027-01-03", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 1", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/01-fast-sunday", "notes": "Church moves to 12:00 this month."},
+    {"id": "e12", "date": "2027-01-05", "kind": "activity", "title": "Board game night", "time": "7:00 PM", "place": "Church", "bring": ["Your favorite board or card game"], "notes": "Have a youth teach everyone a new game."},
+    {"id": "e13", "date": "2027-01-10", "kind": "lesson", "title": "Learn more about the plan of salvation", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/02-second-sunday"},
+    {"id": "e14", "date": "2027-02-09", "kind": "activity", "title": "Pinewood Derby build night 1: design and cut", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Your car kit", "A design idea"], "notes": "No-rules derby: motorized and non-motorized classes. Invite the dads."},
+    {"id": "e15", "date": "2027-01-17", "kind": "lesson", "title": "Learn more about your relationship with God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/03-third-sunday"},
+    {"id": "e16", "date": "2027-01-17", "kind": "event", "title": "Stake youth activity", "time": "5:00 PM", "assign": false},
+    {"id": "e17", "date": "2027-02-16", "kind": "activity", "title": "Pinewood Derby build night 2: shape and sand", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Your car"]},
+    {"id": "e18", "date": "2027-01-24", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e19", "date": "2027-01-24", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "notes": "All presidencies plan next month's activities and lessons, then split by quorum.", "assign": false},
+    {"id": "e20", "date": "2027-02-23", "kind": "activity", "title": "Pinewood Derby build night 3: paint, weights, wheels", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Your car", "Paint, if you have a color in mind"]},
+    {"id": "e21", "date": "2027-01-31", "kind": "lesson", "title": "Fifth Sunday: bishopric's topic", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01"},
+    {"id": "e22", "date": "2027-03-02", "kind": "activity", "title": "Pinewood Derby race night", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Your finished car"], "notes": "Race in the shop, aimed out the big door. Invite families."},
+    {"id": "e23", "date": "2027-02-07", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 2", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/02/fsy-lessons/01-fast-sunday"},
+    {"id": "e24", "date": "2027-01-12", "kind": "activity", "title": "Tag / Hello Neighbor", "time": "7:00 PM", "place": "Church", "notes": "Hide-and-seek tag in the building with the lights low. Set boundaries first."},
+    {"id": "e25", "date": "2027-02-14", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/02/fsy-lessons/02-second-sunday"},
+    {"id": "e26", "date": "2027-01-19", "kind": "activity", "title": "Drawing class", "time": "7:00 PM", "place": "Church", "bring": ["Pencil", "Sketchbook or paper"], "notes": "Taught by one of the youth."},
+    {"id": "e27", "date": "2027-02-21", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/02/fsy-lessons/03-third-sunday"},
+    {"id": "e28", "date": "2027-01-26", "kind": "activity", "title": "Escape room", "time": "7:00 PM", "place": "Church", "notes": "A paper and card escape room set up in the building."},
+    {"id": "e29", "date": "2027-02-28", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/02/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e30", "date": "2027-02-28", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e31", "date": "2027-03-09", "kind": "activity", "title": "Rocket build night 1", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Rocket kit"]},
+    {"id": "e32", "date": "2027-03-07", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 3", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/03/fsy-lessons/01-fast-sunday", "notes": "The Church posts this month's lessons before the month starts."},
+    {"id": "e33", "date": "2027-03-16", "kind": "activity", "title": "Rocket build night 2", "time": "7:00 PM", "place": "Western Fab shop, 768 S Main", "map": "https://www.google.com/maps/search/?api=1&query=768+S+Main+St,+Malad+City,+ID+83252", "bring": ["Your rocket"]},
+    {"id": "e34", "date": "2027-03-14", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/03/fsy-lessons/02-second-sunday"},
+    {"id": "e35", "date": "2027-02-02", "kind": "activity", "title": "Bowling", "time": "7:00 PM", "place": "Bowling alley", "notes": "About $10 a lane for 3 hours."},
+    {"id": "e36", "date": "2027-03-21", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/03/fsy-lessons/03-third-sunday"},
+    {"id": "e37", "date": "2027-03-23", "kind": "activity", "title": "Laser tag", "time": "7:00 PM", "place": "Church gym", "notes": "Laser tag guns, fog machine and lights in the gym."},
+    {"id": "e38", "date": "2027-03-28", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/03/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e39", "date": "2027-03-28", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e40", "date": "2027-03-30", "kind": "activity", "title": "Spring and summer planning night", "time": "7:00 PM", "place": "Church", "notes": "Set dates for the campout and backpacking trip."},
+    {"id": "e43", "date": "2027-04-11", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/04/fsy-lessons/02-second-sunday", "notes": "No class on April 4 (general conference). Ask the bishopric which Sunday is fast Sunday this month."},
+    {"id": "e45", "date": "2027-04-18", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/04/fsy-lessons/03-third-sunday"},
+    {"id": "e47", "date": "2027-04-25", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/04/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e48", "date": "2027-04-25", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e50", "date": "2027-05-02", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 5", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/05/fsy-lessons/01-fast-sunday"},
+    {"id": "e52", "date": "2027-05-09", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/05/fsy-lessons/02-second-sunday"},
+    {"id": "e54", "date": "2027-05-16", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/05/fsy-lessons/03-third-sunday"},
+    {"id": "e56", "date": "2027-05-23", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/05/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e57", "date": "2027-05-23", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e59", "date": "2027-05-30", "kind": "lesson", "title": "Fifth Sunday: bishopric's topic", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/05"},
+    {"id": "e61", "date": "2027-06-06", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 6", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/06/fsy-lessons/01-fast-sunday"},
+    {"id": "e63", "date": "2027-06-13", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/06/fsy-lessons/02-second-sunday"},
+    {"id": "e64", "date": "2027-06-20", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/06/fsy-lessons/03-third-sunday"},
+    {"id": "e65", "date": "2027-06-27", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/06/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e66", "date": "2027-04-03", "kind": "event", "title": "General conference", "end": "2027-04-04", "time": "10:00 AM and 2:00 PM", "notes": "Sessions at 10:00 AM and 2:00 PM both days. No church classes on Sunday. Watch at home or at the church.", "assign": false},
+    {"id": "e70", "date": "2027-06-27", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e72", "date": "2027-07-04", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 7", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/07/fsy-lessons/01-fast-sunday"},
+    {"id": "e74", "date": "2027-07-11", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/07/fsy-lessons/02-second-sunday"},
+    {"id": "e77", "date": "2027-07-18", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/07/fsy-lessons/03-third-sunday"},
+    {"id": "e79", "date": "2027-07-25", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/07/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e80", "date": "2027-07-25", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e82", "date": "2027-08-01", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 8", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/08/fsy-lessons/01-fast-sunday"},
+    {"id": "e84", "date": "2027-08-08", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/08/fsy-lessons/02-second-sunday"},
+    {"id": "e86", "date": "2027-08-15", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/08/fsy-lessons/03-third-sunday"},
+    {"id": "e88", "date": "2027-08-22", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/08/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e89", "date": "2027-08-22", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e91", "date": "2027-08-29", "kind": "lesson", "title": "Fifth Sunday: bishopric’s topic", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/08"},
+    {"id": "e93", "date": "2027-09-05", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 9", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/09/fsy-lessons/01-fast-sunday"},
+    {"id": "e95", "date": "2027-09-12", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/09/fsy-lessons/02-second-sunday"},
+    {"id": "e97", "date": "2027-09-19", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/09/fsy-lessons/03-third-sunday"},
+    {"id": "e99", "date": "2027-09-26", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/09/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e100", "date": "2027-09-26", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e102", "date": "2027-10-02", "kind": "event", "title": "General conference", "end": "2027-10-03", "time": "10:00 AM and 2:00 PM", "notes": "Sessions at 10:00 AM and 2:00 PM both days. No church classes on Sunday. Watch at home or at the church.", "assign": false},
+    {"id": "e104", "date": "2027-10-10", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/10/fsy-lessons/02-second-sunday", "notes": "No class on October 3 (general conference). Ask the bishopric which Sunday is fast Sunday this month."},
+    {"id": "e106", "date": "2027-10-17", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/10/fsy-lessons/03-third-sunday"},
+    {"id": "e108", "date": "2027-10-24", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/10/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e109", "date": "2027-10-24", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e111", "date": "2027-10-31", "kind": "lesson", "title": "Fifth Sunday: bishopric’s topic", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/10"},
+    {"id": "e113", "date": "2027-11-07", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 11", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/11/fsy-lessons/01-fast-sunday"},
+    {"id": "e115", "date": "2027-11-14", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/11/fsy-lessons/02-second-sunday"},
+    {"id": "e117", "date": "2027-11-21", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/11/fsy-lessons/03-third-sunday"},
+    {"id": "e119", "date": "2027-11-28", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/11/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e120", "date": "2027-11-28", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e122", "date": "2027-12-05", "kind": "lesson", "title": "Fast Sunday: FSY guide chapter 12", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/12/fsy-lessons/01-fast-sunday"},
+    {"id": "e124", "date": "2027-12-12", "kind": "lesson", "title": "Second Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/12/fsy-lessons/02-second-sunday"},
+    {"id": "e126", "date": "2027-12-19", "kind": "lesson", "title": "Third Sunday lesson", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/12/fsy-lessons/03-third-sunday"},
+    {"id": "e128", "date": "2027-12-26", "kind": "lesson", "title": "Becoming a covenant son of God", "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/12/fsy-lessons/04b-fourth-sunday"},
+    {"id": "e129", "date": "2027-12-26", "kind": "event", "title": "Monthly planning meeting", "time": "About 10:45 AM", "place": "Church", "assign": false},
+    {"id": "e200", "date": "2027-04-06", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e201", "date": "2027-04-13", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e202", "date": "2027-04-20", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e203", "date": "2027-04-27", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e204", "date": "2027-05-04", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e205", "date": "2027-05-11", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e206", "date": "2027-05-18", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e207", "date": "2027-05-25", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e208", "date": "2027-06-01", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e209", "date": "2027-06-08", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e210", "date": "2027-06-15", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e211", "date": "2027-06-22", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e212", "date": "2027-06-29", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e213", "date": "2027-07-06", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e214", "date": "2027-07-13", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e215", "date": "2027-07-20", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e216", "date": "2027-07-27", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e217", "date": "2027-08-03", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e218", "date": "2027-08-10", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e219", "date": "2027-08-17", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e220", "date": "2027-08-24", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e221", "date": "2027-08-31", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e222", "date": "2027-09-07", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e223", "date": "2027-09-14", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e224", "date": "2027-09-21", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e225", "date": "2027-09-28", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e226", "date": "2027-10-05", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e227", "date": "2027-10-12", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e228", "date": "2027-10-19", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e229", "date": "2027-10-26", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e230", "date": "2027-11-02", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e231", "date": "2027-11-09", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e232", "date": "2027-11-16", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e233", "date": "2027-11-23", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e234", "date": "2027-11-30", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e235", "date": "2027-12-07", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e236", "date": "2027-12-14", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e237", "date": "2027-12-21", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."},
+    {"id": "e238", "date": "2027-12-28", "kind": "activity", "title": "Activity to be planned", "time": "7:00 PM", "notes": "The quorum in charge plans this at the monthly planning meeting."}
+  ],
+  "ideas": [
+    {
+      "id": "i16",
+      "title": "Rocket launch",
+      "notes": "After the March rocket build. Open field. If windy, pick another night."
+    },
+    {
+      "id": "i1",
+      "title": "Campout at the Malad campground",
+      "notes": "Summer, overnight, permission forms"
+    },
+    {
+      "id": "i2",
+      "title": "Backpacking trip",
+      "notes": "Summer, overnight, permission forms"
+    },
+    {
+      "id": "i8",
+      "title": "Backpacking gear check",
+      "notes": "Before the backpacking trip"
+    },
+    {
+      "id": "i9",
+      "title": "Outdoor cooking 1: build skillets and griddles",
+      "notes": "At the shop. Forms."
+    },
+    {
+      "id": "i10",
+      "title": "Outdoor cooking 2: Dutch oven",
+      "notes": "Forms"
+    },
+    {
+      "id": "i11",
+      "title": "Outdoor cooking 3: Dutch oven dessert",
+      "notes": "Forms"
+    },
+    {
+      "id": "i12",
+      "title": "Outdoor cooking 4: backpacking stove meals",
+      "notes": "Practice for the backpacking trip. Forms."
+    },
+    {
+      "id": "i13",
+      "title": "Frisbee",
+      "notes": "Spring"
+    },
+    {
+      "id": "i14",
+      "title": ".22 shooting",
+      "notes": "Shooting range. Forms. Qualified instructor and the Bishop's OK first."
+    },
+    {
+      "id": "i15",
+      "title": "Shotgun skeet shooting",
+      "notes": "Shooting range. Forms. Qualified instructor and the Bishop's OK first."
+    },
+    {
+      "id": "i4",
+      "title": "Trebuchet pumpkin toss",
+      "notes": "October"
+    },
+    {
+      "id": "i5",
+      "title": "Knife or hatchet sheaths",
+      "notes": "At the shop"
+    },
+    {
+      "id": "i3",
+      "title": "Snow cave or winter campout",
+      "notes": "If we get deep snow"
+    },
+    {
+      "id": "i7",
+      "title": "Night games in the snow",
+      "notes": ""
+    },
+    {
+      "id": "i6",
+      "title": "Service project",
+      "notes": "Yard cleanup or snow shoveling, when the bishop gives a date"
+    }
+  ],
+  "links": [
+    {
+      "title": "Aaronic Priesthood Quorum Theme",
+      "url": "https://www.churchofjesuschrist.org/study/manual/aaronic-priesthood-quorum-theme",
+      "note": "Read together every Tuesday"
+    },
+    {
+      "title": "For the Strength of Youth guide",
+      "url": "https://www.churchofjesuschrist.org/study/manual/for-the-strength-of-youth",
+      "note": "The pamphlet. Each month studies one chapter"
+    },
+    {
+      "title": "This month's Sunday lessons",
+      "url": "https://www.churchofjesuschrist.org/study/ftsoy/2026/12",
+      "note": "For the Strength of Youth magazine, December 2026"
+    },
+    {
+      "title": "January 2027 lessons",
+      "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01",
+      "note": "For the Strength of Youth magazine"
+    },
+    {
+      "title": "2027 youth theme: Rejoice in Christ",
+      "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/02-rejoice-in-christ-in-2027",
+      "note": "From the Young Women and Young Men general presidencies"
+    },
+    {
+      "title": "Youth tool kit",
+      "url": "https://www.churchofjesuschrist.org/study/ftsoy/2027/01/tool-kit/00-intro",
+      "note": "Presidency agendas, activity planner, printable resources"
+    },
+    {
+      "title": "Permission and Medical Release Form",
+      "url": "https://assets.churchofjesuschrist.org/ec/6a/ec6a32b2ded011eda8abeeeeac1eefc32321140e/2017_parental_or_guardian_permission_medical_release.pdf",
+      "note": "Needed for overnight, out-of-area or higher-risk activities"
+    },
+    {
+      "title": "Church safety resources",
+      "url": "https://www.churchofjesuschrist.org/callings/safety",
+      "note": "Planning a safe activity"
+    },
+    {
+      "title": "General Handbook, chapter 20: Activities",
+      "url": "https://www.churchofjesuschrist.org/study/manual/general-handbook/20-activities",
+      "note": "Rules for activities, travel and forms"
+    }
+  ],
+  "howto": [
+    "Receipts: submit them in the Church Tools app for bishopric approval, then text the bishopric that you sent one.",
+    "Food at Roll Ones: charge it to the 4th Ward and print your name clearly.",
+    "Keep hatchets and other tools yourself. Food and one-time supplies get reimbursed."
+  ]
+}
