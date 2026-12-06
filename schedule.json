@@ -8,8 +8,8 @@
   "quorums": {
     "priests": {
       "name": "Priests",
-      "bishopric": "Bishop Tyrell Neal",
-      "adviser": "Brother Michael Sperry",
+      "bishopric": "Tyrell Neal",
+      "adviser": "Michael Sperry",
       "labels": [
         "President",
         "1st assistant",
@@ -25,8 +25,8 @@
     },
     "teachers": {
       "name": "Teachers",
-      "bishopric": "Brother Dave Schow",
-      "adviser": "Brother Dale Jacaway",
+      "bishopric": "Dave Schow",
+      "adviser": "Dale Jacaway",
       "labels": [
         "President",
         "1st counselor",
@@ -42,8 +42,8 @@
     },
     "deacons": {
       "name": "Deacons",
-      "bishopric": "Brother Ryan Walton",
-      "adviser": "Brother Brett Fowers",
+      "bishopric": "Ryan Walton",
+      "adviser": "Brett Fowers",
       "labels": [
         "President",
         "1st counselor",
@@ -154,31 +154,31 @@
   "leaders": [
     {
       "role": "Bishop, Priests quorum president",
-      "name": "Bishop Tyrell Neal"
+      "name": "Tyrell Neal"
     },
     {
       "role": "1st counselor, over the Teachers",
-      "name": "Brother Dave Schow"
+      "name": "Dave Schow"
     },
     {
       "role": "2nd counselor, over the Deacons",
-      "name": "Brother Ryan Walton"
+      "name": "Ryan Walton"
     },
     {
       "role": "Sunday lessons",
-      "name": "Brother Tyler Roberts"
+      "name": "Tyler Roberts"
     },
     {
       "role": "Tuesday activities, Teachers adviser",
-      "name": "Brother Dale Jacaway"
+      "name": "Dale Jacaway"
     },
     {
       "role": "Deacons adviser, homebound sacrament",
-      "name": "Brother Brett Fowers"
+      "name": "Brett Fowers"
     },
     {
       "role": "Priests adviser, executive secretary",
-      "name": "Brother Michael Sperry"
+      "name": "Michael Sperry"
     }
   ],
   "leadNote": "January: the bishopric is reorganizing presidencies. Sam moves to the Priests, Orson to the Teachers, and three new Deacons come in.",
