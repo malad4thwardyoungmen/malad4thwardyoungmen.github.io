@@ -154,6 +154,12 @@ summary{cursor:pointer;font-weight:700;color:var(--accent);padding:8px 0;min-hei
 .kinds input:checked+span{background:var(--green);color:#fff}
 .kinds input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
 .msg{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(150px + env(safe-area-inset-bottom,0px));z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;max-width:min(92vw,520px)}
+.bump{margin-top:14px;background:var(--tint);border-radius:12px;padding:10px 12px}
+.bump label{margin:0 0 6px}
+.bump .acts{margin-top:0}
+.hint{margin:8px 0 0;font-size:14px;color:var(--soft)}
+.steps{margin:6px 0 4px;padding-left:22px}
+.steps li{margin:6px 0}
 .foot{font-size:14px;color:var(--soft);padding-block:20px}
 @media (min-width:700px){.sheet{left:50%;right:auto;bottom:auto;top:6vh;transform:translateX(-50%);width:min(560px,92vw);max-height:86vh;border-radius:18px;padding:18px 24px 24px}.sheet .grab{display:none}}
 </style>
@@ -166,7 +172,7 @@ const SKEL = '<!doctype html><html><head><meta charset=utf8><meta name=viewport 
 const SC = '<' + '/script>';
 const FORM_URL = 'https://assets.churchofjesuschrist.org/ec/6a/ec6a32b2ded011eda8abeeeeac1eefc32321140e/2017_parental_or_guardian_permission_medical_release.pdf';
 const LBASE = 'https://www.churchofjesuschrist.org/study/ftsoy/';
-const SAVED = JSON.parse(document.getElementById('ym-state').textContent);
+let SAVED = JSON.parse(document.getElementById('ym-state').textContent);
 let S = JSON.parse(JSON.stringify(SAVED));
 let tab = 'cal', aFilter = 'open', aLater = false, showPast = false, editing = false, changes = 0, canEdit = false, art = null, saving = false;
 try { tab = localStorage.getItem('ym-tab') || 'cal'; } catch (e) {}
@@ -373,8 +379,56 @@ function moreView() {
   const how = editing
     ? S.howto.map((h, i) => `<div class="card"><textarea data-bind="howto.${i}">${esc(h)}</textarea><div class="acts"><button class="mini" data-act="delhow" data-i="${i}">Remove</button></div></div>`).join('') + `<button class="mini" data-act="addhow">+ Add how-to</button>`
     : `<div class="card"><ul style="margin:0;padding-left:20px">${S.howto.map(h => `<li>${esc(h)}</li>`).join('')}</ul></div>`;
-  const pin = editing ? `<section class="sec"><h2>Edit PIN</h2><p class="lead">Leaders type this 4-digit PIN before editing.</p><button class="mini" data-act="setpin">Change the PIN</button></section>` : '';
+  const pin = editing ? `<section class="sec"><h2>Edit PIN</h2><p class="lead">Leaders type this 4-digit PIN before editing.</p><button class="mini" data-act="setpin">Change the PIN</button> <button class="mini" data-act="ghforget">Forget the GitHub key on this device</button></section>` : '';
   return `<main class="gut"><div class="col"><section class="sec"><h2>Activity ideas</h2><p class="lead">Ideas the young men came up with that aren't on the calendar yet.</p>${addIdea}<div>${ideas || '<p class="lead">No ideas yet.</p>'}</div></section><section class="sec"><h2>Lessons and resources</h2>${ls}${editing ? `<button class="mini" data-act="addlink">+ Add link</button>` : ''}</section><section class="sec"><h2>Money and supplies</h2>${how}</section>${pin}</div></main>`;
+}
+
+// ---------- bump Tuesdays ----------
+const TBD = 'Activity to be planned';
+const TBD_NOTE = 'The quorum in charge plans this at the monthly planning meeting.';
+const actOn = k => S.events.find(x => x.kind === 'activity' && x.date === k && !x.off);
+const openOn = k => { const x = actOn(k); return !x || x.title === TBD; };
+const blank = k => ({ id: newId('e'), date: k, kind: 'activity', title: TBD, time: '7:00 PM', notes: TBD_NOTE });
+function tueSlots(from) {
+  const acts = S.events.filter(x => x.kind === 'activity');
+  const end = pd(acts.reduce((m, x) => x.date > m ? x.date : m, from)); end.setDate(end.getDate() + 7);
+  const out = [];
+  for (const d = pd(from); d <= end; d.setDate(d.getDate() + 7)) { const k = ymd(d); if (!acts.some(x => x.date === k && x.off)) out.push(k); }
+  return out;
+}
+function bump(id, dir) {
+  const e = byId(id); if (!e || e.kind !== 'activity') return { text: 'This only works on a Tuesday activity.' };
+  if (e.date < today()) return { text: 'That week is already past.' };
+  const s0 = pd(e.date); s0.setDate(s0.getDate() - 21);
+  const slots = tueSlots(ymd(s0)), i = slots.indexOf(e.date);
+  if (i < 0) return { text: 'This only works on a Tuesday activity.' };
+  const plural = n => n + ' Tuesday' + (n === 1 ? '' : 's');
+  if (dir > 0) {
+    if (openOn(slots[i])) return { text: 'This Tuesday is already open.' };
+    let j = i; while (j < slots.length && !openOn(slots[j])) j++;
+    if (j === slots.length) { const d = pd(slots[j - 1]); d.setDate(d.getDate() + 7); slots.push(ymd(d)); }
+    const gap = actOn(slots[j]); if (gap) S.events = S.events.filter(x => x !== gap);
+    const run = slots.slice(i, j).map(actOn);
+    run.forEach((x, n) => { x.date = slots[i + n + 1]; });
+    S.events.push(blank(slots[i]));
+    return { ok: true, text: 'Moved ' + plural(run.length) + ' a week later. ' + shortDate(slots[i]) + ' is open now.' };
+  }
+  const selfOpen = openOn(slots[i]), g = selfOpen ? i : i - 1, a = selfOpen ? i + 1 : i;
+  if (g < 0) return { text: 'There is no earlier Tuesday to move into.' };
+  if (slots[g] < today()) return { text: 'Can\'t move into a week that is already past.' };
+  if (!openOn(slots[g])) return { text: shortDate(slots[g]) + ' already has ' + actOn(slots[g]).title + '. Open that night first, or use Swap.' };
+  let j = a; while (j < slots.length && !openOn(slots[j])) j++;
+  if (j === a) return { text: 'The next Tuesday is open too, so there is nothing to move up.' };
+  const gap = actOn(slots[g]); if (gap) S.events = S.events.filter(x => x !== gap);
+  const run = slots.slice(a, j).map(actOn);
+  run.forEach((x, n) => { x.date = slots[g + n]; });
+  S.events.push(blank(slots[j - 1]));
+  return { ok: true, text: 'Moved ' + plural(run.length) + ' a week earlier. ' + shortDate(slots[j - 1]) + ' is open now.' };
+}
+function bumpBox(e) {
+  const b = (dir, label) => `<button class="btn" type="button" data-act="bump" data-dir="${dir}" data-id="${esc(e.id)}">${label}</button>`;
+  if (e.title === TBD) return `<div class="bump"><label>Open night</label><div class="acts">${b(-1, 'Pull the next Tuesdays up ↑')}</div><p class="hint">Moves the Tuesdays after this one a week earlier, up to the next open night.</p></div>`;
+  return `<div class="bump"><label>Can't do it this week, or need room?</label><div class="acts">${b(1, '1 week later ↓')}${b(-1, '1 week earlier ↑')}</div><p class="hint">Moves this Tuesday and the ones after it, up to the next open night.</p></div>`;
 }
 
 // ---------- sheets ----------
@@ -421,6 +475,7 @@ function formEvent(e, isNew) {
   ${f('place', 'Where', e.place, 'text', 'act')}
   ${f('end', 'End date (for a multi-day trip)', e.end, 'date', 'ev')}
   <div><label for="f-notes">Notes</label><textarea id="f-notes" name="notes">${esc(e.notes || '')}</textarea></div>
+  ${!isNew && e.kind === 'activity' && !e.off ? bumpBox(e) : ''}
   <details><summary>More details</summary>
   <div data-grp="act"><label for="f-bring">What to bring (one per line)</label><textarea id="f-bring" name="bring">${esc((e.bring || []).join('\n'))}</textarea></div>
   <div data-grp="act"><label class="ck"><input type="checkbox" name="forms" ${e.forms ? 'checked' : ''}> Permission forms needed</label><label class="ck"><input type="checkbox" name="off" ${e.off ? 'checked' : ''}> No activity this week</label></div>
@@ -507,25 +562,59 @@ function compose() {
   const json = JSON.stringify(S).replace(/</g, '\\u003c');
   return SKEL + '\n<title>4th Ward Young Men</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<style id="ym-css">' + css + '</style>\n\n<div id="app"></div>\n\n<script type="application/json" id="ym-state">' + json + SC + '\n\n<script id="ym-app">' + code + SC + '\n</body></html>';
 }
+// ---------- saving to GitHub ----------
+const GH = { owner: 'malad4thwardyoungmen', repo: 'malad4thwardyoungmen.github.io', path: 'schedule.json', branch: 'main' };
+const GH_API = 'https://api.github.com/repos/' + GH.owner + '/' + GH.repo + '/contents/' + GH.path;
+const ghToken = () => { try { return localStorage.getItem('ym-gh-key') || ''; } catch (e) { return ''; } };
+const ghHead = tok => ({ Authorization: 'Bearer ' + tok, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' });
+function b64enc(str) { const b = new TextEncoder().encode(str); let s = ''; for (let i = 0; i < b.length; i += 8192) s += String.fromCharCode.apply(null, b.subarray(i, i + 8192)); return btoa(s); }
+function b64dec(s) { return new TextDecoder().decode(Uint8Array.from(atob(String(s).replace(/\s/g, '')), c => c.charCodeAt(0))); }
+function fmtState(o) {
+  const c = { ...o, events: [...o.events].sort((a, b) => a.date.localeCompare(b.date) || ORDER[a.kind] - ORDER[b.kind]) };
+  return '{\n' + Object.keys(c).map(k => '  ' + JSON.stringify(k) + ': ' + (k === 'events' ? '[\n' + c[k].map(e => '    ' + JSON.stringify(e)).join(',\n') + '\n  ]' : JSON.stringify(c[k], null, 2).replace(/\n/g, '\n  '))).join(',\n') + '\n}\n';
+}
+const canon = o => JSON.stringify({ ...o, updated: '', events: [...(o.events || [])].sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0) });
+const sameData = (a, b) => canon(a) === canon(b);
+async function ghGet(tok) {
+  const r = await fetch(GH_API + '?ref=' + GH.branch + '&t=' + Date.now(), { headers: ghHead(tok), cache: 'no-store' });
+  if (r.status === 401 || r.status === 403 || r.status === 404) throw { code: 'auth' };
+  if (!r.ok) throw { code: 'net' };
+  const m = await r.json();
+  return { sha: m.sha, data: JSON.parse(b64dec(m.content)) };
+}
+async function freshen() {
+  const tok = ghToken(); if (!tok || changes) return;
+  try { const cur = await ghGet(tok); if (!changes && !sameData(cur.data, SAVED)) { SAVED = cur.data; S = JSON.parse(JSON.stringify(SAVED)); render(); } } catch (e) {}
+}
+function tokenSheet(note) {
+  return `<form data-form="token"><h3>Connect GitHub to save</h3><p class="when">Saving writes the schedule to the website. Do this once on each phone or computer you edit from.</p>${note ? `<p class="need">${esc(note)}</p>` : ''}
+  <ol class="steps"><li><a href="https://github.com/settings/tokens/new?scopes=public_repo&description=Young%20Men%20website" target="_blank" rel="noopener">Open GitHub's key page ↗</a> signed in as dalejacaway-max.</li><li>Pick an Expiration (a year is fine), then tap <b>Generate token</b> at the bottom.</li><li>Copy the key (it starts with ghp_) and paste it here.</li></ol>
+  <label for="gh-k">GitHub key</label><input id="gh-k" name="key" type="password" autocomplete="off" required>
+  <p class="need" id="ghmsg" hidden></p>
+  <div class="acts"><button class="btn pri" type="submit">Connect and save</button><button class="btn" type="button" data-act="close">Cancel</button></div></form>`;
+}
 async function save() {
-  if (!art || saving) return;
+  if (saving) return;
+  const tok = ghToken();
+  if (!tok) { openSheet(tokenSheet()); return; }
   const ae = document.activeElement; if (ae && ae.blur) ae.blur();
   saving = true; render();
   S.updated = today(); stash();
-  try { sessionStorage.setItem('ym-keep-editing', '1'); } catch (e) {}
   try {
-    await art.publish(compose());
-    clearStash();
+    const cur = await ghGet(tok);
+    if (!sameData(cur.data, SAVED)) throw { code: 'conflict', data: cur.data };
+    const r = await fetch(GH_API, { method: 'PUT', headers: { ...ghHead(tok), 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Update schedule ' + today(), content: b64enc(fmtState(S)), sha: cur.sha, branch: GH.branch }) });
+    if (r.status === 401 || r.status === 403 || r.status === 404) throw { code: 'auth' };
+    if (r.status === 409 || r.status === 422) throw { code: 'conflict' };
+    if (!r.ok) throw { code: 'net' };
+    SAVED = JSON.parse(JSON.stringify(S)); changes = 0; bindDirty = {}; clearStash(); saving = false; render();
+    msg('Saved. Everyone sees it in a few minutes.');
   } catch (err) {
-    saving = false;
-    try { sessionStorage.removeItem('ym-keep-editing'); } catch (e) {}
+    saving = false; render();
     const c = err && err.code;
-    if (c === 'conflict') { msg('Someone else saved first. Reloading their version; your edits can be restored.'); return; }
-    if (['not_writer', 'not_granted', 'consent_required', 'capability_disabled', 'capability_removed', 'not_declared'].includes(c)) { canEdit = false; editing = false; msg('This page is view-only for you.'); render(); return; }
-    if (c === 'rate_limited') msg('Saving too fast. Wait a minute, then tap Save again.');
-    else if (c === 'too_large') msg('Too much to save at once. Remove some old items.');
-    else msg('Could not save. Try again in a minute.');
-    render();
+    if (c === 'auth') { try { localStorage.removeItem('ym-gh-key'); } catch (e) {} openSheet(tokenSheet('GitHub did not accept that key. Make a new one.')); }
+    else if (c === 'conflict') openSheet(`<h3>Someone else saved first</h3><p class="when">The schedule changed on the website after you started. Your edits are not saved yet.</p><div class="acts"><button class="btn pri" data-act="ghnewest">Load the newest version</button><button class="btn" data-act="close">Keep my edits for now</button></div>`);
+    else msg('Could not reach GitHub. Check the internet and tap Save again.');
   }
 }
 function unlocked() { try { return !!S.pinHash && sessionStorage.getItem('ym-unlock') === S.pinHash; } catch (e) { return false; } }
@@ -557,7 +646,7 @@ document.addEventListener('click', ev => {
   else if (a === 'edit') {
     if (!canEdit) return;
     if (editing) { if (!changes) { editing = false; closeSheet(); render(); } else msg('Save or undo your changes first.'); return; }
-    if (unlocked()) { editing = true; render(); } else openSheet(pinSheet(S.pinHash ? 'enter' : 'set'));
+    if (unlocked()) { editing = true; render(); freshen(); } else openSheet(pinSheet(S.pinHash ? 'enter' : 'set'));
   }
   else if (a === 'setpin') openSheet(pinSheet('set'));
   else if (a === 'add') {
@@ -579,6 +668,15 @@ document.addEventListener('click', ev => {
   else if (a === 'dellink') { S.links.splice(+t.dataset.i, 1); mark(); }
   else if (a === 'addhow') { S.howto.push(''); mark(); }
   else if (a === 'delhow') { S.howto.splice(+t.dataset.i, 1); mark(); }
+  else if (a === 'bump') {
+    const f = t.closest('form[data-form=event]'), before = JSON.stringify(S), ch = changes;
+    if (f) applyEvent(f);
+    const r = bump(t.dataset.id, +t.dataset.dir);
+    if (r.ok) { closeSheet(); mark(); msg(r.text + ' Tap Save to keep it.'); }
+    else { S = JSON.parse(before); changes = ch; render(); msg(r.text); }
+  }
+  else if (a === 'ghforget') { try { localStorage.removeItem('ym-gh-key'); } catch (e) {} msg('GitHub key removed from this device.'); }
+  else if (a === 'ghnewest') { closeSheet(); S = JSON.parse(JSON.stringify(SAVED)); changes = 0; bindDirty = {}; clearStash(); render(); freshen(); }
   else if (a === 'save') save();
   else if (a === 'discard') {
     if (t.dataset.sure) { S = JSON.parse(JSON.stringify(SAVED)); changes = 0; bindDirty = {}; clearStash(); render(); }
@@ -615,8 +713,20 @@ document.addEventListener('submit', ev => {
     } else {
       if (pinHash(p) !== S.pinHash) return bad('Wrong PIN.');
       try { sessionStorage.setItem('ym-unlock', S.pinHash); } catch (e) {}
-      closeSheet(); editing = true; render();
+      closeSheet(); editing = true; render(); freshen();
     }
+    return;
+  }
+  if (kind === 'token') {
+    const key = String(new FormData(f).get('key') || '').trim(), m = document.getElementById('ghmsg'), b = f.querySelector('[type=submit]');
+    const bad = t => { m.textContent = t; m.hidden = false; b.disabled = false; };
+    if (!key) return bad('Paste the key first.');
+    b.disabled = true;
+    fetch('https://api.github.com/repos/' + GH.owner + '/' + GH.repo, { headers: ghHead(key) }).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(j => {
+      if (!j.permissions || !j.permissions.push) return bad('That key cannot change this website. Make sure you are signed in as dalejacaway-max and checked public_repo.');
+      try { localStorage.setItem('ym-gh-key', key); } catch (e) {}
+      closeSheet(); save();
+    }).catch(() => bad('GitHub did not accept that key. Copy it again and paste it here.'));
     return;
   }
   if (kind === 'event') { applyEvent(f); closeSheet(); }
@@ -640,17 +750,12 @@ document.addEventListener('submit', ev => {
 });
 
 render();
-(async () => {
-  try {
-    return;
-    const [u, a] = await Promise.all([window.claude.use('user'), window.claude.use('artifact')]);
-    art = a;
-    canEdit = !!a && !!(u && await u.canEdit());
-    let keep = false; try { keep = sessionStorage.getItem('ym-keep-editing') === '1'; sessionStorage.removeItem('ym-keep-editing'); } catch (e) {}
-    if (canEdit && keep && unlocked()) editing = true;
-    if (canEdit) render();
-    checkDraft();
-  } catch (e) {}
+(() => {
+  canEdit = true;
+  let keep = false; try { keep = sessionStorage.getItem('ym-keep-editing') === '1'; sessionStorage.removeItem('ym-keep-editing'); } catch (e) {}
+  if (keep && unlocked()) { editing = true; freshen(); }
+  render();
+  checkDraft();
 })();
 }
 </script>
