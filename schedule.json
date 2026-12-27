@@ -1,7 +1,7 @@
 {
   "pinHash": "28ac37eb",
   "v": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-27",
   "ward": "Malad 4th Ward",
   "themeText": "I am a beloved son of God, and He has a work for me to do.\n\nWith all my heart, might, mind, and strength, I will love God, keep my covenants, and use His priesthood to serve others, beginning in my own home.\n\nAs I strive to serve, exercise faith, repent, and improve each day, I will qualify to receive temple blessings and the enduring joy of the gospel.\n\nI will prepare to become a diligent missionary, loyal husband, and loving father by being a true disciple of Jesus Christ.\n\nI will help prepare the world for the Savior’s return by inviting all to come unto Christ and receive the blessings of His Atonement.",
   "themeUrl": "https://www.churchofjesuschrist.org/study/manual/aaronic-priesthood-quorum-theme",
@@ -193,7 +193,7 @@
     {"id":"e08","date":"2026-12-22","kind":"activity","title":"Chair soccer","time":"7:00 PM","place":"Church gym"},
     {"id":"e09","date":"2026-12-27","kind":"lesson","title":"Becoming a covenant son of God","url":"https://www.churchofjesuschrist.org/study/ftsoy/2026/12/fsy-lessons/04b-fourth-sunday","teacher":"Paul"},
     {"id":"e10","date":"2026-12-29","kind":"activity","title":"Sacrament training for the new deacons","time":"7:00 PM","place":"Church chapel","notes":"Teach the new deacons how to pass the sacrament. They start in mid-January."},
-    {"id":"e11","date":"2027-01-03","kind":"lesson","title":"Fast Sunday: FSY guide chapter 1","url":"https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/01-fast-sunday","notes":"Church moves to 12:00 this month."},
+    {"id":"e11","date":"2027-01-03","kind":"lesson","title":"Fast Sunday: FSY guide chapter 1","url":"https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/01-fast-sunday","notes":"Church moves to 12:00 this month.","teacher":"Bishop Neil"},
     {"id":"e12","date":"2027-01-05","kind":"activity","title":"Board game night","time":"7:00 PM","place":"Church","bring":["Your favorite board or card game"],"notes":"Have a youth teach everyone a new game."},
     {"id":"e13","date":"2027-01-10","kind":"lesson","title":"Learn more about the plan of salvation","url":"https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/02-second-sunday"},
     {"id":"e24","date":"2027-01-12","kind":"activity","title":"Tag / Hello Neighbor","time":"7:00 PM","place":"Church","notes":"Hide-and-seek tag in the building with the lights low. Set boundaries first."},
