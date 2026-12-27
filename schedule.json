@@ -200,7 +200,7 @@
     {"id":"e15","date":"2027-01-17","kind":"lesson","title":"Learn more about your relationship with God","url":"https://www.churchofjesuschrist.org/study/ftsoy/2027/01/fsy-lessons/03-third-sunday"},
     {"id":"e16","date":"2027-01-17","kind":"event","title":"Stake youth activity","time":"5:00 PM","assign":false},
     {"id":"e26","date":"2027-01-19","kind":"activity","title":"Drawing class","time":"7:00 PM","place":"Church","bring":["Pencil","Sketchbook or paper"],"notes":"Taught by one of the youth."},
-    {"id":"e18","date":"2027-01-24","kind":"event","title":"Stake conference","place":"https://maps.app.goo.gl/EmtQXrqPP4qjPg4S7?g_st=ic"},
+    {"id":"e18","date":"2027-01-24","kind":"event","title":"Stake conference"},
     {"id":"e19","date":"2027-01-24","kind":"event","title":"Monthly planning meeting","time":"About 10:45 AM","place":"Church","notes":"All presidencies plan next month's activities and lessons, then split by quorum.","assign":false},
     {"id":"e28","date":"2027-01-26","kind":"activity","title":"Escape room","time":"7:00 PM","place":"Church","notes":"A paper and card escape room set up in the building."},
     {"id":"e21","date":"2027-01-31","kind":"lesson","title":"Fifth Sunday: bishopric's topic","url":"https://www.churchofjesuschrist.org/study/ftsoy/2027/01"},
